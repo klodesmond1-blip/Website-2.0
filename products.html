@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tina's Store Online | Products</title>
+  <meta name="description" content="Tina's Store Online: lipsticks, skincare and beauty essentials, ordered online.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="logo" href="index.html">Tina's Store Online</a>
+    <button id="menu-toggle" class="icon-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <button id="theme-toggle" class="icon-btn" type="button" aria-pressed="false">Dark mode</button>
+    <nav id="site-nav" aria-label="Main">
+      <ul><li><a href="index.html">Home</a></li><li><a href="products.html" aria-current="page">Products</a></li><li><a href="contact.html">Contact</a></li></ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="section">
+      <h1>Our products</h1>
+      <div class="filters" role="group" aria-label="Filter products by type">
+        <button type="button" class="filter active" data-filter="all" aria-pressed="true">All</button><button type="button" class="filter" data-filter="lips" aria-pressed="false">Lips</button><button type="button" class="filter" data-filter="face" aria-pressed="false">Face</button><button type="button" class="filter" data-filter="eyes" aria-pressed="false">Eyes</button><button type="button" class="filter" data-filter="skin" aria-pressed="false">Skin</button>
+      </div>
+      <p id="filter-status" role="status">Showing all 6 products.</p>
+      <div class="grid">
+        <article class="card" data-category="lips">
+          <img src="images/lipstick.svg" alt="Illustration of a deep red lipstick with its tube" width="200" height="200" loading="lazy">
+          <h3>Matte Lipstick</h3>
+          <p>Long-lasting colour in five shades.</p>
+          <p class="price">GH₵ 45</p>
+        </article>
+        <article class="card" data-category="face">
+          <img src="images/foundation.svg" alt="Illustration of a foundation bottle with a pump" width="200" height="200" loading="lazy">
+          <h3>Liquid Foundation</h3>
+          <p>Light coverage that suits many skin tones.</p>
+          <p class="price">GH₵ 80</p>
+        </article>
+        <article class="card" data-category="face">
+          <img src="images/blush.svg" alt="Illustration of a round compact of pink blush" width="200" height="200" loading="lazy">
+          <h3>Powder Blush</h3>
+          <p>A soft pink glow for everyday wear.</p>
+          <p class="price">GH₵ 50</p>
+        </article>
+        <article class="card" data-category="eyes">
+          <img src="images/eyeshadow.svg" alt="Illustration of an open eyeshadow palette with six colours" width="200" height="200" loading="lazy">
+          <h3>Eyeshadow Palette</h3>
+          <p>Twelve shades, from neutral to bold.</p>
+          <p class="price">GH₵ 95</p>
+        </article>
+        <article class="card" data-category="eyes">
+          <img src="images/mascara.svg" alt="Illustration of a mascara tube and its pink cap" width="200" height="200" loading="lazy">
+          <h3>Volume Mascara</h3>
+          <p>Dark, defined lashes without clumps.</p>
+          <p class="price">GH₵ 40</p>
+        </article>
+        <article class="card" data-category="skin">
+          <img src="images/body-butter.svg" alt="Illustration of a jar of shea body butter" width="200" height="200" loading="lazy">
+          <h3>Shea Body Butter</h3>
+          <p>Rich daily moisture for dry skin.</p>
+          <p class="price">GH₵ 60</p>
+        </article>
+      </div>
+      <p class="note">Sample products and prices. Replace them with Tina's real ones.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Tina's Store Online</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
